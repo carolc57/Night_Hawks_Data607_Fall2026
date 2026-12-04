@@ -1,0 +1,56 @@
+---
+title: "DataProject3"
+authors: "Kingsley Kpoku, Carol Campbell, and Caresse Cross"
+format: pdf
+editor: visual
+---
+
+## Project 3 - Most Valued Data Science Skills
+
+NIGHT HAWKS TEAM MEMBERS : Kingsley Kpoku, Carol Campbell, and Caresse Cross
+
+#### **APPROACH**
+
+Our group will analyze U.S. job postings from November 2022 using the gsearch_jobs.csv dataset from Kaggle. We want to identify common data skills and explore job opportunities by location, company, and salary.
+
+We will use PostgreSQL to organize the data into related tables. We will clean the data by standardizing locations, removing unnecessary characters and spaces from skill entries, grouping skills into categories such as R, SQL, and Python, and standardizing SQL-related skill names.
+
+We will use R to explore the data and create visualizations focusing on location, company, job skills, and remote versus hybrid work arrangements. We will use GitHub to share code, Google Docs for documentation, and Zoom for meetings. Finally, we will summarize our findings and prepare a group presentation.
+
+#### **COLLABORATION TOOLS**
+
+We will use GitHub to share code, Google Docs for documentation, and Zoom for meetings. Finally, we will summarize our findings and prepare a group presentation. We will keep the raw data and project files in a shared, access-controlled group location and confirm that every member can open them.
+
+**Github Repo:** <https://github.com/carolc57/Night_Hawks_Data607_Fall2026>
+
+#### **DATA SOURCE**
+
+**Source:** <https://www.kaggle.com/datasets/lukebarousse/data-analyst-job-postings-google-search>
+
+The project dataset is gsearch_jobs.csv, created by Luke Barousse and distributed through Kaggle and has Apache 2.0 open source license.
+
+The original CSV includes fields such as job_id, title, company_name, location, via, description, schedule and salary fields, search_term, date_time, search_location, and description_tokens. We will load the file with PostgreSQL to inspect types and profile columns, then load the unchanged source into a SQL staging table. Carol will use SQL scripts to populate and validate the normalized tables. Each column will receive cleaning rules suited to its values; the raw source will remain unchanged.
+
+#### **LOGICAL DATABASE MODEL**
+
+The database model uses \`index\` to identify each job posting. Separate tables will store company, location, salary, source, search information, and job skills. Each table will be connected using primary and foreign keys. Job skills will be stored as individual records linked to postings through a junction table, allowing us to organize and analyze skills. A separate junction table will connect job title and location. A separate junction table will connect salary and job title. 
+
+**DataScienceSkills Database Tables**
+
+![](images/WhatsApp%20Image%202026-10-28%20at%2010.32.31%20PM.jpeg)
+
+#### **PLANNED APPROACH**
+
+1.  **Coordinate the group work** - create the shared communication space, GitHub repository, documentation file, and task tracker; agree on the research question and work schedule.
+
+2.  **Acquire and document the data** - We will record the Kaggle source, access date, collection notes, and limitations, and place the raw CSV in the shared project folder.
+
+3.  **Design and load the relational database** - We will finalize the logical model, build the SQL tables, load the data. 
+
+4.  **Prepare and explore the data in R** - We will apply documented, column-specific cleaning rules; parse description tokens into job-skill links; perform exploratory analysis; and create visualizations.
+
+5.  **Document findings and conclusions** - We will assemble the data rationale, acquisition and loading process, database approach, analysis, limitations, and group conclusion.
+
+6.  **Prepare and rehearse the presentation** - All members will review the project together, confirm each person can explain the full workflow, and agree who presents each section.
+
+**The research question, results, and findings will be finalized after the group profiles the dataset and completes the analysis.**
